@@ -4137,11 +4137,7 @@ a.link-arrow:hover,
 }
 
 .logo[data-i18n="profileName"] {
-    font-family: "Times New Roman", Times, serif;
-}
-
-.logo[data-i18n="profileName"]:is(:lang(zh), :lang(ja)) {
-    font-family: FangSong, STFangsong, "仿宋", "Songti SC", "Yu Mincho", serif;
+    font-family: DengXian, "等线", system-ui, sans-serif;
 }
 
 .hero-links {
