@@ -33,6 +33,12 @@
             print-color-adjust: exact;
         }
 
+        @media screen {
+            body {
+                background: color-mix(in srgb, var(--accent) 50%, transparent);
+            }
+        }
+
         a {
             color: var(--accent);
             text-decoration: none;
