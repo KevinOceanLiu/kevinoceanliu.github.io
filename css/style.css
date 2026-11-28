@@ -367,6 +367,7 @@ body {
     font-family: var(--font-family);
 }
 
+.logo[data-i18n="profileName"]:is(:lang(zh), :lang(ja)),
 .home-page.is-translated .home-layout {
     font-family: 'Times New Roman', SimSun, STSong, 'Songti SC', serif;
 }
@@ -3050,6 +3051,10 @@ a.link-arrow:hover,
 .cv-line-section h2 {
     color: var(--text-light);
     font-size: 13px;
+}
+
+.logo[data-i18n="profileName"],
+.cv-line-section h2 {
     font-weight: 650;
     letter-spacing: 0.01em;
 }
@@ -4134,10 +4139,6 @@ a.link-arrow:hover,
 
 .hero-name-katakana {
     font-size: 14px;
-}
-
-.logo[data-i18n="profileName"] {
-    font-family: DengXian, "等线", system-ui, sans-serif;
 }
 
 .hero-links {
