@@ -4136,12 +4136,11 @@ a.link-arrow:hover,
     font-size: 14px;
 }
 
-.home-page .hero-name-line {
+.logo[data-i18n="profileName"] {
     font-family: "Times New Roman", Times, serif;
 }
 
-.home-page .hero-name-cjk,
-.home-page .hero-name-katakana {
+.logo[data-i18n="profileName"]:is(:lang(zh), :lang(ja)) {
     font-family: FangSong, STFangsong, "仿宋", "Songti SC", "Yu Mincho", serif;
 }
 

@@ -74,6 +74,7 @@ const homeLanguageButtons = document.querySelectorAll('.language-button[data-lan
 const homeTranslations = {
     zh: {
         pageTitle: '刘海洋 - 个人主页',
+        profileName: '刘 海洋',
         navHome: '首页',
         navPublications: '学术论文',
         navNews: '我的新闻',
@@ -124,6 +125,7 @@ const homeTranslations = {
     },
     ja: {
         pageTitle: '劉 海洋 - 個人サイト',
+        profileName: 'リユウ　カイヨウ',
         navHome: 'ホーム',
         navPublications: '研究業績',
         navNews: 'ニュース',
@@ -181,6 +183,7 @@ function applyHomeLanguage(language) {
         return;
     }
 
+    document.documentElement.lang = language;
     document.title = translations.pageTitle;
     document.querySelector('.home-page')?.classList.add('is-translated');
 
