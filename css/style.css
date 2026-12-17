@@ -4737,22 +4737,6 @@ select {
     padding-bottom: 4px;
 }
 
-/* Keep the left half of the divider straight, then follow the original wave. */
-.others-page .others-section-header {
-    position: relative;
-}
-
-.others-page .others-section-header::after {
-    content: "";
-    position: absolute;
-    inset: auto 0 -4px;
-    height: 9px;
-    pointer-events: none;
-    background: var(--divider-color);
-    -webkit-mask: url("../images/heading-ribbon-mask.svg?v=20261217-line") center / 100% 100% no-repeat;
-    mask: url("../images/heading-ribbon-mask.svg?v=20261217-line") center / 100% 100% no-repeat;
-}
-
 /* Retain the shared 18px gap below each title. */
 .home-page .cv-line-section + .cv-line-section > h2 {
     margin-top: -23px;
@@ -5029,7 +5013,7 @@ select {
 }
 
 .news-announcement time {
-    background: linear-gradient(to right, var(--border-color) 0%, #ffffff 100%);
+    border-bottom: 1px solid var(--divider-color);
     display: block;
     margin-bottom: 18px;
     padding-left: 28px;
