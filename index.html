@@ -6,7 +6,7 @@
     <link rel="canonical" href="https://kevinoceanliu.github.io/">
     <meta property="og:url" content="https://kevinoceanliu.github.io/">
     <title>Liu Haiyang - Personal Website</title>
-    <link rel="stylesheet" href="css/style.css?v=20261128-home-heading-ecogeo">
+    <link rel="stylesheet" href="css/style.css?v=20261217-gray-lines">
 </head>
 <body>
     <nav class="navbar">
@@ -189,6 +189,20 @@
             <img src="images/ocean-muted.png" alt="" class="page-closing-logo" aria-hidden="true">
         </section>
     </main>
+
+    <!-- The seven button PNGs include a gray tile. Mask that color only. -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <filter id="clear-icon-gray" color-interpolation-filters="sRGB">
+            <feFlood flood-color="#d9d9d9" result="gray"/>
+            <feComposite in="SourceGraphic" in2="gray" operator="over"/>
+            <feBlend in2="gray" mode="difference"/>
+            <feColorMatrix values="0 0 0 0 0
+                                   0 0 0 0 0
+                                   0 0 0 0 0
+                                   3 3 3 0 -0.08" result="ink"/>
+            <feComposite in="SourceGraphic" in2="ink" operator="in"/>
+        </filter>
+    </svg>
 
     <script src="js/script.js?v=20261128-profile-name"></script>
     <script src="js/visitor-tracker.js"></script>
