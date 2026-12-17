@@ -4808,6 +4808,10 @@ select {
 }
 
 @media (max-width: 768px) {
+    .home-page .cv-line-section > h2 {
+        height: auto;
+    }
+
     .home-page > .home-layout {
         margin-left: auto;
         margin-right: auto;
